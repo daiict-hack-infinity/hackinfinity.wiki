@@ -38,7 +38,10 @@ Crop.py allows farmers to post their harvests on an open, transparent platform. 
 
 ## Connection to Agriculture
 
-Crop.py is an end-to-end Crop Management System. It gives farmers the ability to make informed decisions, based on concrete data, gives them information to take the best care of their crop, and provides a platform for farmers to directly access the consumer market.
+Crop.py is an end-to-end Crop Management System. 
+- It gives farmers the ability to make informed decisions, based on concrete data
+- It gives them information to take the best care of their crop
+- It provides a platform for farmers to directly access the consumer market.
 
 
 
