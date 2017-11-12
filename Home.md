@@ -53,6 +53,17 @@ Crop.py is an end-to-end Crop Management System.
 ![Rainfall Data](https://i.imgur.com/jW1jIaS.png)
 
 **Temperature**
+![Temperature](https://i.imgur.com/44ssRe3.png)
 
+**Humidity**
+![Humidity](https://i.imgur.com/QNY3NOp.png)
 
+### Models
+**Temperature Model**
+![Temperature Model](https://i.imgur.com/jaq1Eia.png)
 
+**Rainfall Model**
+![Rainfall Model](https://i.imgur.com/ks7uDHq.png)
+
+**Humidity Model**
+![Humidity Model](https://i.imgur.com/mpyTGM9.png)
