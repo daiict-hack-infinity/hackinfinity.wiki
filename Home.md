@@ -45,5 +45,14 @@ Crop.py is an end-to-end Crop Management System.
 
 
 
+## Screenshots
+
+### Data
+
+**Rainfall**
+![Rainfall Data](https://i.imgur.com/jW1jIaS.png)
+
+**Temperature**
+
 
 
