@@ -47,6 +47,9 @@ Crop.py is an end-to-end Crop Management System.
 
 ## Screenshots
 
+### OTP
+![OTP Delivery](https://i.imgur.com/lJ6ye1O.png)
+
 ### Data
 
 **Rainfall**
