@@ -74,8 +74,10 @@ The team members are named, Saumya Shah, Anant Joshi, Vatsal Doshi, Sarmishta Ve
 
 Anant is a third year student who specializes in network security. He also has keen interests in android and backend web development.
 
-Saumya is a third year student who holds keen interests in machine learning and data sciences and also specializes in backend web development in Django.
+Saumya is a third year student who holds keen interests in Machine Learning and Deep Learning and also specializes in backend web development in Django.
 
-Sarmishta is a third year student who holds keen interests in machine learning and data sciences and also specializes in front end web development.
+Sarmishta is a third year student who holds keen interests in Machine Learning and Deep Learning and also specializes in front-end web development.
 
-Vatsal specializes in web development in PHP and Django and 
+Vatsal is a third year student who specializes in web development in PHP and Django and was our main backend developer for this hackathon.
+
+Viral is a second year student who has keen interests in web development specializing in front-end web development and PHP.
