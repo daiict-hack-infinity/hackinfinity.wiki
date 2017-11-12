@@ -67,3 +67,15 @@ Crop.py is an end-to-end Crop Management System.
 
 **Humidity Model**
 ![Humidity Model](https://i.imgur.com/mpyTGM9.png)
+  
+About us
+We are a team of 5 students from Dwarkadas J Sanghvi College of Engineering, Mumbai. Taking part in hackathons is one of our keen interests.  
+The team members are named, Saumya Shah, Anant Joshi, Vatsal Doshi, Sarmishta Velury and Viral Tagdiwala.  
+
+Anant is a third year student who specializes in network security. He also has keen interests in android and backend web development.
+
+Saumya is a third year student who holds keen interests in machine learning and data sciences and also specializes in backend web development in Django.
+
+Sarmishta is a third year student who holds keen interests in machine learning and data sciences and also specializes in front end web development.
+
+Vatsal specializes in web development in PHP and Django and 
