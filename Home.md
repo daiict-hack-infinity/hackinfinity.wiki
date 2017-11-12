@@ -2,9 +2,6 @@
 
 The Smart Crop-Management System
 
-## Demo Video
-
-
 ## Description
 
 **Crop.py** is a smart, end-to-end crop management system.
@@ -36,6 +33,14 @@ Crop.py allows farmers to post their harvests on an open, transparent platform. 
 - #### Technology Stack
 **Front End**: HTML, CSS, Bootstrap  
 **Back End**: Django, Scikit-Learn (Machine Learning Model)
+
+## Demo Video
+
+## Connection to Agriculture
+
+Crop.py is an end-to-end Crop Management System. It gives farmers the ability to make informed decisions, based on concrete data, gives them information to take the best care of their crop, and provides a platform for farmers to directly access the consumer market.
+
+
 
 
 
